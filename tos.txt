@@ -40,6 +40,12 @@ ZiRoGeN Services provides a variety of professional solutions including data ana
 
 -Clients are required to provide all necessary instructions, files, and information to allow timely and accurate completion of projects.
 -Any delays caused by incomplete information will extend delivery times accordingly.
+-After a client receives a service product, they are accountable for all the damage is does when misused.
+-A salesperson from this company will guide clients through the ordering process on our behalf.
+-The same salesperson will return to their corresponding clients every Saturday to check for new orders, feedback, and reviews.
+-The service tier is decided under the supervision and negotiation of the salesperson.
+-Payments are only accepted in Nepali Rupees (NRS / NPR).
+-Payments are only taken when the product is being delivered to the client. 
 
 9. Agreement & Cancellation
 
@@ -100,6 +106,12 @@ ZiRoGeN सेवाहरूले डेटा विश्लेषण (व�
 
 -ग्राहकहरूले परियोजनाहरू समयमै र सही रूपमा पूरा गर्न अनुमति दिन सबै आवश्यक निर्देशनहरू, फाइलहरू, र जानकारी प्रदान गर्न आवश्यक छ।
 -अपूर्ण जानकारीको कारणले हुने कुनै पनि ढिलाइले तदनुसार डेलिभरी समय बढाउनेछ।
+-ग्राहकले सेवा उत्पादन प्राप्त गरेपछि, दुरुपयोग गर्दा हुने सबै क्षतिको लागि तिनीहरू जवाफदेही हुन्छन्।
+-यस कम्पनीको एक विक्रेताले हाम्रो तर्फबाट अर्डर प्रक्रिया मार्फत ग्राहकहरूलाई मार्गदर्शन गर्नेछ।
+-उही विक्रेता नयाँ अर्डर, प्रतिक्रिया र समीक्षा जाँच गर्न प्रत्येक शनिबार आफ्ना सम्बन्धित ग्राहकहरूकहाँ फर्कनेछन्।
+-सेवा तह विक्रेताको पर्यवेक्षण र वार्तामा निर्णय गरिन्छ।
+-भुक्तानीहरू नेपाली रुपैयाँ (NRS / NPR) मा मात्र स्वीकार गरिन्छ।
+-ग्राहकलाई उत्पादन डेलिभरी भइरहेको बेला मात्र भुक्तानी लिइन्छ।
 
 ९. सम्झौता र रद्द
 
@@ -122,11 +134,11 @@ ZiRoGeN सेवाहरूले डेटा विश्लेषण (व�
 Amendments:
 Format: 'Version {VersionName}: {CreationDateIn'Bikram Sambat'(B.S.)(YYYY-MM-DD)} / {CreationDateIn'Anno Domini'(A.D.)(YYYY-MM-DD)}'
 
-Version A: 2082-07-06 / 2025-10-23
+Version A: 2082-07-09 / 2025-10-26
 
 
 
 संशोधनहरू:
 ढाँचा: 'संस्करण {संस्करणनाम}: {CreationDateIn'Bikram Sambat'(B.S.)(YYYY-MM-DD)} / {CreationDateIn'Anno Domini'(A.D.)(YYYY-MM-DD)}'
 
-संस्करण A: २०८२-०७-०६ / २०२५-१०-२३
+संस्करण A: २०८२-०७-०९ / २०२५-१०-२६
